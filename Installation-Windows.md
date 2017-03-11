@@ -19,3 +19,10 @@ ___
 ##UTILISATION WINDOWS   
 
 Double clic sur 'Tron.py'  
+
+___
+###Mise à jour
+
+Pygame peux être installer avec la commande:
+
+    python pip install pygame
